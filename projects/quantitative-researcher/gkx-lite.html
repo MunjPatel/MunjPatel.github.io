@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GKX-Lite — Purged ML Horse Race | Munj Patel</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../css/style.css">
+</head>
+<body>
+  <nav class="nav">
+    <div class="nav-inner container">
+      <a href="../../index.html" class="logo">Munj Patel</a>
+      <ul class="nav-links">
+        <li><a href="../../index.html#education">Education</a></li>
+        <li><a href="../../index.html#experience">Experience</a></li>
+        <li><a href="../../index.html#research">Research</a></li>
+        <li><a href="../../index.html#skills">Skills</a></li>
+        <li><a href="../../index.html#projects">Projects</a></li>
+        <li><a href="../../index.html#articles">Articles</a></li>
+        <li><a href="../../index.html#contact">Let's Talk</a></li>
+      </ul>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">☰</button>
+    </div>
+  </nav>
+
+  <main class="container">
+    <a href="../../index.html#projects" class="back-link">← Back to Projects</a>
+
+    <header class="project-hero">
+      <h1>GKX-Lite — Purged ML Horse Race</h1>
+      <div class="project-meta">
+        <span>Quantitative Research · ML asset pricing · Ken French portfolios</span>
+      </div>
+      <div class="project-hero-image">
+        <img src="../../assets/images/projects/gkx_lite.png" alt="GKX-Lite — Purged ML Horse Race">
+      </div>
+    </header>
+
+    <div class="project-body">
+
+      <h2>Research question</h2>
+      <p class="question">
+        On public characteristic portfolios, do penalized models (Elastic Net / trees) recover
+        out-of-sample predictive content that kitchen-sink OLS destroys — under purged walk-forward
+        validation and cost-aware long–short translation (Gu–Kelly–Xiu spirit)?
+      </p>
+
+      <h2>Overview</h2>
+      <p>
+        Without WRDS, I built a portfolio-level GKX analogue: 25 Size–BM + 10 Momentum portfolios,
+        features at <em>t</em> (lagged returns, sort ranks, 36-month FF5+MOM betas) predicting <em>t+1</em>
+        returns. Models: baseline OLS, full OLS, Elastic Net, LightGBM. Validation uses expanding
+        walk-forward with purge/embargo (AFML Ch.7). Predictions become monthly long–short books net of 10 bps.
+      </p>
+
+      <h2>Results</h2>
+      <table class="results-table">
+        <thead><tr><th>Model</th><th>Mean OOS R²</th><th>Rank IC</th><th>LS Sharpe (net)</th><th>t-stat</th></tr></thead>
+        <tbody>
+          <tr><td>Baseline OLS</td><td>−0.101</td><td>0.033</td><td>0.14</td><td>0.97</td></tr>
+          <tr><td>Full OLS</td><td>−0.106</td><td>0.044</td><td>0.24</td><td>1.63</td></tr>
+          <tr><td><strong>Elastic Net</strong></td><td>−0.105</td><td>0.044</td><td><strong>0.29</strong></td><td>1.97</td></tr>
+          <tr><td>LightGBM</td><td>−0.185</td><td>−0.051</td><td>−0.14</td><td>−0.93</td></tr>
+        </tbody>
+      </table>
+
+      <div class="figure-block">
+        <img src="../../assets/images/projects/gkx_lite.png" alt="GKX horse race Sharpes and wealth">
+        <p class="figure-caption">
+          Elastic Net leads net long–short Sharpe (+0.05 vs full OLS) but t≈1.97 does <em>not</em> clear an HLZ t≳3 discovery bar after racing four families. LightGBM loses.
+        </p>
+      </div>
+
+      <h2>Interpretation</h2>
+      <p>
+        In my horse race, shrinkage helped versus kitchen-sink OLS on the portfolio metric, but this is not a
+        stock-level WRDS replication, and I do not treat the edge as a multiple-testing–proof discovery.
+      </p>
+
+      <div class="project-ctas">
+        <a href="https://doi.org/10.1093/rfs/hhaa009" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Source paper →</a>
+        <a href="https://qr-gkx-lite.streamlit.app/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Live dashboard →</a>
+        <a href="https://github.com/MunjPatel/qr-gkx-lite" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Source code</a>
+      </div>
+    </div>
+  </main>
+
+  <script src="../../js/main.js"></script>
+</body>
+</html>

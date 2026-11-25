@@ -56,7 +56,7 @@
           <div class="timeline-content">
             <h3>New York University, Tandon School of Engineering</h3>
             <p class="timeline-loc">New York, USA</p>
-            <p class="timeline-desc">Master of Science, Financial Engineering · GPA: 3.889/4.0</p>
+            <p class="timeline-desc">Master of Science, Financial Engineering · GPA: 3.86/4.0</p>
             <p class="timeline-date">Aug 2025 — May 2027</p>
           </div>
         </div>
@@ -87,9 +87,25 @@
       <div class="section-header">
         <p class="section-tag">Background</p>
         <h2 class="section-title">Experience</h2>
-        <p class="section-sub">Data analytics, pipelines, and stakeholder reporting — foundational skills for quant workflows.</p>
+        <p class="section-sub">Quantitative equity research, NLP theme extraction, and production research tooling for PMs and risk.</p>
       </div>
       <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <h3>PGIM</h3>
+            <p class="timeline-loc">Quantitative Equity Research Summer Associate · Returning Spring 2027 as Quantitative Research Associate</p>
+            <p class="timeline-date">Summer 2026 (3 months) · Returning Spring 2027</p>
+            <ul class="timeline-list">
+              <li>Built an end-to-end narrative/theme research pipeline on millions of Bloomberg news articles so PMs can see which themes are emerging, fading, recurring, or periodic over any user-selected window — and which countries, companies, and sectors those themes hit</li>
+              <li>Engineered a high-throughput Phase-1 cleaning stack (MongoDB → filter/normalize/clean) with process pools and multi-hundred-thousand-document batches to keep kernel memory stable under production-scale news volume</li>
+              <li>Compared BERTopic (embeddings → UMAP → HDBSCAN → c-TF-IDF) vs a graph bottom-up alternative (FAISS kNN → iGraph micro-clusters → HDBSCAN); ~95% median max-cluster cosine similarity over 20+ years of history; shipped BERTopic + VectorDB as the production path</li>
+              <li>Designed monthly topic-continuity “lineages” (centroid cosine matching across rolling windows with merge/emerge rules) and LLM-normalized theme names (Qwen) so themes can be tracked as continuous research objects, not one-off clusters</li>
+              <li>Mapped theme ↔ ticker ↔ sector/country exposures and delivered org-wide Dash dashboards for PMs (theme browser + two-way company↔theme views) and for risk modeling (themes as narrative factors into the existing risk stack)</li>
+              <li>Returning Spring 2027 to extend the system into alpha research: test whether emerging/fading/recurring themes lead returns before they are fully priced</li>
+            </ul>
+          </div>
+        </div>
         <div class="timeline-item">
           <div class="timeline-marker"></div>
           <div class="timeline-content">
@@ -188,49 +204,54 @@
     <div class="container">
       <div class="section-header">
         <p class="section-tag">Portfolio</p>
-        <h2 class="section-title">Projects by Focus Area</h2>
+        <h2 class="section-title">Projects by Role</h2>
       </div>
 
+      <!-- Quantitative Researcher -->
       <div class="category-block">
-        <h3 class="category-title">Risk Modeling & Analysis</h3>
+        <h3 class="category-title">Quantitative Researcher</h3>
         <div class="cards-grid">
-          <a href="projects/chebyshev.html" class="card">
+          <a href="projects/quantitative-researcher/pgim-narrative-themes.html" class="card">
             <div class="card-image">
-              <img src="assets/images/chebychev_pricing_engine.gif" alt="Chebyshev Pricing Engine">
+              <img src="assets/images/projects/pgim_narrative_themes.png" alt="PGIM Narrative Themes">
             </div>
             <div class="card-content">
-              <div class="card-tags"><span class="card-tag">Python</span><span class="card-tag">Risk</span><span class="card-tag card-tag-skill">Tail Risk · Non-parametric Pricing</span></div>
-              <h3 class="card-title">Chebyshev Pricing & Risk Engine</h3>
-              <p class="card-desc">Non-parametric pricing using Chebyshev's Inequality for tail-risk and Black Swan detection.</p>
+              <div class="card-tags"><span class="card-tag">PGIM</span><span class="card-tag">NLP</span><span class="card-tag card-tag-skill">Themes · Lineages · Risk Feed</span></div>
+              <h3 class="card-title">PGIM Narrative Theme Research Pipeline</h3>
+              <p class="card-desc">Production news→theme lineages with theme↔company/sector maps for PMs and risk; Spring 2027 alpha extension.</p>
             </div>
           </a>
-          <a href="projects/drawdown-simulator.html" class="card">
+          <a href="projects/quantitative-researcher/vme-craftsmanship.html" class="card">
             <div class="card-image">
-              <img src="assets/images/drawdown_risk_simulator.gif" alt="Drawdown Risk Simulator">
+              <img src="assets/images/projects/vme_craftsmanship.png" alt="VME Craftsmanship">
             </div>
             <div class="card-content">
-              <div class="card-tags"><span class="card-tag">Monte Carlo</span><span class="card-tag">Risk</span><span class="card-tag card-tag-skill">Volatility Regimes · Drawdown Probability</span></div>
-              <h3 class="card-title">Drawdown Risk Simulator</h3>
-              <p class="card-desc">Monte Carlo simulation and volatility regime detection for short-term drawdown probability.</p>
+              <div class="card-tags"><span class="card-tag">Python</span><span class="card-tag">Factors</span><span class="card-tag card-tag-skill">AMP · Mix vs Integrate · HLZ</span></div>
+              <h3 class="card-title">VME Craftsmanship — Mix vs Integrate</h3>
+              <p class="card-desc">AMP value/momentum structure + AQR integrate-vs-mix tests under costs and multiple-testing hurdles.</p>
             </div>
           </a>
-          <a href="projects/cdo-valuation.html" class="card">
+          <a href="projects/quantitative-researcher/weather-features.html" class="card">
             <div class="card-image">
-              <img src="assets/images/cdo_tranches.png" alt="CDO Valuation">
+              <img src="assets/images/projects/weather_features.png" alt="Weather Features">
             </div>
             <div class="card-content">
-              <div class="card-tags"><span class="card-tag card-tag-course">Valuation</span><span class="card-tag card-tag-skill">Structured Credit · Tranche Pricing</span></div>
-              <h3 class="card-title">CDO Valuation and Risk Modeling</h3>
-              <p class="card-desc">Structured credit valuation and risk modeling — NYU Valuation course project.</p>
+              <div class="card-tags"><span class="card-tag">PIT</span><span class="card-tag">Alt-Data</span><span class="card-tag card-tag-skill">NOAA · Cao–Wei · Walk-Forward IC</span></div>
+              <h3 class="card-title">PIT Weather × Equity Features</h3>
+              <p class="card-desc">Point-in-time weather→SPX feature research with honest null/fragile OOS results after baseline controls.</p>
             </div>
           </a>
-        </div>
-      </div>
-
-      <div class="category-block">
-        <h3 class="category-title">Asset & Portfolio Management</h3>
-        <div class="cards-grid">
-          <a href="projects/alphacouncil.html" class="card">
+          <a href="projects/quantitative-researcher/gkx-lite.html" class="card">
+            <div class="card-image">
+              <img src="assets/images/projects/gkx_lite.png" alt="GKX-Lite">
+            </div>
+            <div class="card-content">
+              <div class="card-tags"><span class="card-tag">ML</span><span class="card-tag">Python</span><span class="card-tag card-tag-skill">GKX · Purged CV · Elastic Net</span></div>
+              <h3 class="card-title">GKX-Lite — Purged ML Horse Race</h3>
+              <p class="card-desc">OLS vs Elastic Net vs LightGBM on Ken French portfolios under purged walk-forward and cost-aware L/S books.</p>
+            </div>
+          </a>
+          <a href="projects/quantitative-researcher/alphacouncil.html" class="card">
             <div class="card-image">
               <img src="assets/images/alpha_council.gif" alt="AlphaCouncil">
             </div>
@@ -240,98 +261,115 @@
               <p class="card-desc">3 specialized agents (Quant, Fundamental, Risk) for consensus-based trade desk insights.</p>
             </div>
           </a>
-          <a href="projects/ridge-regression.html" class="card">
+        </div>
+      </div>
+
+      <!-- Data Scientist -->
+      <div class="category-block">
+        <h3 class="category-title">Data Scientist</h3>
+        <div class="cards-grid">
+          <a href="projects/data-scientist/calibrated-credit.html" class="card">
             <div class="card-image">
-              <img src="assets/images/ridge_timeseries.png" alt="Ridge Regression Time Series">
+              <img src="assets/images/projects/calibrated_credit.png" alt="Calibrated Credit">
             </div>
             <div class="card-content">
-              <div class="card-tags"><span class="card-tag article">Article</span><span class="card-tag">Ridge</span><span class="card-tag card-tag-skill">Time Series · Ridge Regression</span></div>
-              <h3 class="card-title">Adaptive Time Series Forecasting with Rolling Ridge Regression</h3>
-              <p class="card-desc">Rolling-window Ridge Regression on ^GSPC (2014–2024) — deterministic trends with stochastic residuals.</p>
+              <div class="card-tags"><span class="card-tag">LightGBM</span><span class="card-tag">Calibration</span><span class="card-tag card-tag-skill">Expected Loss · Decisioning</span></div>
+              <h3 class="card-title">Calibrated Credit Decisioning</h3>
+              <p class="card-desc">Calibrated PD model with Platt/isotonic calibration and expected-loss approval thresholds.</p>
+            </div>
+          </a>
+          <a href="projects/data-scientist/model-monitoring.html" class="card">
+            <div class="card-image">
+              <img src="assets/images/projects/model_monitoring.png" alt="Model Monitoring">
+            </div>
+            <div class="card-content">
+              <div class="card-tags"><span class="card-tag">MLOps</span><span class="card-tag">PSI</span><span class="card-tag card-tag-skill">Drift · Prediction Logs</span></div>
+              <h3 class="card-title">Model Health Monitor</h3>
+              <p class="card-desc">Michelangelo-style prediction–outcome monitoring with PSI drift alerts and incident postmortem.</p>
+            </div>
+          </a>
+          <a href="projects/data-scientist/experiment-uplift.html" class="card">
+            <div class="card-image">
+              <img src="assets/images/projects/experiment_uplift.png" alt="Experiment Uplift">
+            </div>
+            <div class="card-content">
+              <div class="card-tags"><span class="card-tag">Causal</span><span class="card-tag">A/B</span><span class="card-tag card-tag-skill">Uplift · T-Learner · SRM</span></div>
+              <h3 class="card-title">Experimentation &amp; Uplift Lab</h3>
+              <p class="card-desc">Trustworthy A/B diagnostics plus T-learner uplift targeting on Criteo incrementality data.</p>
             </div>
           </a>
         </div>
       </div>
 
+      <!-- Credit Risk -->
       <div class="category-block">
-        <h3 class="category-title">Derivatives & Option Pricing</h3>
+        <h3 class="category-title">Credit Risk</h3>
         <div class="cards-grid">
-          <a href="projects/basket-option.html" class="card">
+          <a href="projects/credit-risk/credit-risk-engine.html" class="card">
             <div class="card-image">
-              <img src="assets/images/basket_option.png" alt="Basket Option Valuation">
+              <img src="assets/images/projects/credit_risk_engine.png" alt="Credit Risk Engine">
             </div>
             <div class="card-content">
-              <div class="card-tags"><span class="card-tag card-tag-course">Valuation</span><span class="card-tag card-tag-skill">Multi-Asset Options · Risk Premium</span></div>
-              <h3 class="card-title">Basket Option Valuation and Risk Premium Modeling</h3>
-              <p class="card-desc">Multi-asset option valuation and risk premium analysis — NYU Valuation course.</p>
+              <div class="card-tags"><span class="card-tag">Python</span><span class="card-tag">Credit</span><span class="card-tag card-tag-skill">Merton · IRB · Migrations</span></div>
+              <h3 class="card-title">Credit Risk Engine</h3>
+              <p class="card-desc">Distance-to-default, rating-migration loss simulation, and unit-tested Basel IRB sensitivities.</p>
             </div>
           </a>
-          <a href="projects/spx-option-pricing.html" class="card">
+          <a href="projects/credit-risk/cdo-valuation.html" class="card">
             <div class="card-image">
-              <img src="assets/images/spx_options.png" alt="SPX Option Pricing">
+              <img src="assets/images/cdo_tranches.png" alt="CDO Valuation">
             </div>
             <div class="card-content">
-              <div class="card-tags"><span class="card-tag card-tag-course">Valuation</span><span class="card-tag card-tag-skill">Options Pricing · Implied Volatility</span></div>
-              <h3 class="card-title">SPX Empirical Option Pricing Analysis</h3>
-              <p class="card-desc">Empirical analysis of S&P 500 index options — Python and Excel implementation.</p>
+              <div class="card-tags"><span class="card-tag card-tag-course">Valuation</span><span class="card-tag card-tag-skill">Structured Credit · Tranche Pricing</span></div>
+              <h3 class="card-title">CDO Valuation and Risk Modeling</h3>
+              <p class="card-desc">Structured credit valuation and risk modeling — NYU Valuation course project.</p>
             </div>
           </a>
-        </div>
-      </div>
-
-      <div class="category-block">
-        <h3 class="category-title">Fixed Income & Credit</h3>
-        <div class="cards-grid">
-          <a href="projects/merton-debt.html" class="card">
+          <a href="projects/credit-risk/merton-debt.html" class="card">
             <div class="card-image">
               <img src="assets/images/merton_credit.png" alt="Merton Debt Model">
             </div>
             <div class="card-content">
               <div class="card-tags"><span class="card-tag card-tag-course">Valuation</span><span class="card-tag card-tag-skill">Structural Credit · Capital Structure</span></div>
-              <h3 class="card-title">Merton Debt Model and Capital Structure Optimization</h3>
+              <h3 class="card-title">Merton Debt Model and Capital Structure</h3>
               <p class="card-desc">Structural credit model and optimal capital structure — NYU Valuation course.</p>
             </div>
           </a>
-          <a href="projects/yield-curve.html" class="card">
-            <div class="card-image">
-              <img src="assets/images/yield_curve.png" alt="Yield Curve Bootstrapping">
-            </div>
-            <div class="card-content">
-              <div class="card-tags"><span class="card-tag card-tag-course">Valuation</span><span class="card-tag card-tag-skill">Bootstrapping · Discount Curves</span></div>
-              <h3 class="card-title">US Treasury Yield Curve Bootstrapping</h3>
-              <p class="card-desc">Bootstrap methodology for building discount curves from Treasury market data.</p>
-            </div>
-          </a>
         </div>
       </div>
 
+      <!-- Model Validation / Risk Quant -->
       <div class="category-block">
-        <h3 class="category-title">NLP & Thematic Research</h3>
+        <h3 class="category-title">Model Validation &amp; Risk Quant</h3>
         <div class="cards-grid">
-          <a href="projects/newsquant.html" class="card">
+          <a href="projects/model-validation/model-validation-pack.html" class="card">
             <div class="card-image">
-              <img src="assets/images/news_quant.gif" alt="NewsQuant">
+              <img src="assets/images/projects/model_validation.png" alt="Model Validation Pack">
             </div>
             <div class="card-content">
-              <div class="card-tags"><span class="card-tag">NLP</span><span class="card-tag">Streamlit</span><span class="card-tag card-tag-skill">Sentiment Analysis · Thematic Research</span></div>
-              <h3 class="card-title">NewsQuant: Thematic Market Research</h3>
-              <p class="card-desc">NLP pipeline to quantify news sentiment impact on asset prices for thematic research.</p>
+              <div class="card-tags"><span class="card-tag">SR 11-7</span><span class="card-tag">Python</span><span class="card-tag card-tag-skill">Challenge · Monitoring · Findings</span></div>
+              <h3 class="card-title">Model Validation Pack</h3>
+              <p class="card-desc">Independent challenge of the credit engine with conceptual soundness, outcomes analysis, and pass/fail board.</p>
             </div>
           </a>
-        </div>
-      </div>
-
-      <div class="category-block">
-        <h3 class="category-title">Time Series & Forecasting</h3>
-        <div class="cards-grid">
-          <a href="projects/lstm-fintrends.html" class="card">
+          <a href="projects/model-validation/chebyshev.html" class="card">
             <div class="card-image">
-              <img src="assets/images/lstm_fin_trends.gif" alt="LSTM FinTrends">
+              <img src="assets/images/chebychev_pricing_engine.gif" alt="Chebyshev Pricing Engine">
             </div>
             <div class="card-content">
-              <div class="card-tags"><span class="card-tag">LSTM</span><span class="card-tag">Forecasting</span><span class="card-tag card-tag-skill">Time Series · Deep Learning</span></div>
-              <h3 class="card-title">LSTM-FinTrends</h3>
-              <p class="card-desc">LSTM-based directional forecasting for stock indices with Flask visualization.</p>
+              <div class="card-tags"><span class="card-tag">Python</span><span class="card-tag">Risk</span><span class="card-tag card-tag-skill">Tail Risk · Non-parametric Pricing</span></div>
+              <h3 class="card-title">Chebyshev Pricing &amp; Risk Engine</h3>
+              <p class="card-desc">Non-parametric pricing using Chebyshev's Inequality for tail-risk and Black Swan detection.</p>
+            </div>
+          </a>
+          <a href="projects/model-validation/drawdown-simulator.html" class="card">
+            <div class="card-image">
+              <img src="assets/images/drawdown_risk_simulator.gif" alt="Drawdown Risk Simulator">
+            </div>
+            <div class="card-content">
+              <div class="card-tags"><span class="card-tag">Monte Carlo</span><span class="card-tag">Risk</span><span class="card-tag card-tag-skill">Volatility Regimes · Drawdown Probability</span></div>
+              <h3 class="card-title">Drawdown Risk Simulator</h3>
+              <p class="card-desc">Monte Carlo simulation and volatility regime detection for short-term drawdown probability.</p>
             </div>
           </a>
         </div>
@@ -447,7 +485,7 @@
   <footer class="footer">
     <div class="container">
       <div class="footer-inner">
-        <p class="footer-copy">© 2025 Munj Patel · New York University</p>
+        <p class="footer-copy">© 2026 Munj Patel · New York University</p>
       </div>
     </div>
   </footer>

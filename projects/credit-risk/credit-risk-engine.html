@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Credit Risk Engine | Munj Patel</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../css/style.css">
+</head>
+<body>
+  <nav class="nav">
+    <div class="nav-inner container">
+      <a href="../../index.html" class="logo">Munj Patel</a>
+      <ul class="nav-links">
+        <li><a href="../../index.html#education">Education</a></li>
+        <li><a href="../../index.html#experience">Experience</a></li>
+        <li><a href="../../index.html#research">Research</a></li>
+        <li><a href="../../index.html#skills">Skills</a></li>
+        <li><a href="../../index.html#projects">Projects</a></li>
+        <li><a href="../../index.html#articles">Articles</a></li>
+        <li><a href="../../index.html#contact">Let's Talk</a></li>
+      </ul>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">☰</button>
+    </div>
+  </nav>
+
+  <main class="container">
+    <a href="../../index.html#projects" class="back-link">← Back to Projects</a>
+
+    <header class="project-hero">
+      <h1>Credit Risk Engine</h1>
+      <div class="project-meta">
+        <span>Credit Risk · Structural DD · Migrations · IRB</span>
+      </div>
+      <div class="project-hero-image">
+        <img src="../../assets/images/projects/credit_risk_engine.png" alt="Credit Risk Engine">
+      </div>
+    </header>
+
+    <div class="project-body">
+
+      <h2>Research / risk question</h2>
+      <p class="question">
+        Can a transparent, unit-tested stack connect structural distance-to-default, rating-migration
+        loss simulation, and Basel IRB risk-weight sensitivities on public market data?
+      </p>
+
+      <h2>Overview</h2>
+      <p>
+        Merton-style DD from equity + illustrative debt, mapped to PD; portfolio losses via rating
+        migration × LGD; IRB risk-weight grid with monotonicity tests. Built to be challenged by the
+        model-validation pack.
+      </p>
+
+      <h2>Results</h2>
+      <div class="figure-block">
+        <img src="../../assets/images/projects/credit_risk_engine.png" alt="DD panel and IRB RW">
+        <p class="figure-caption">
+          Left: distance-to-default time series for the demo names. Right: IRB risk weight rising in PD —
+          the regulatory sensitivity the validation pack checks.
+        </p>
+      </div>
+
+      <h2>Interpretation</h2>
+      <p>
+        This is a public-data methodology engine, not a bank production model: debt is illustrative and PD mapping is simplified.
+        I built it so I can defend the math and challenge it independently.
+      </p>
+
+      <div class="project-ctas">
+        <a href="https://www.bis.org/publ/bcbs128.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Source (Basel IRB) →</a>
+        <a href="https://qr-credit-risk-engine.streamlit.app/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Live dashboard →</a>
+        <a href="https://github.com/MunjPatel/credit-risk-engine" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Source code</a>
+      </div>
+    </div>
+  </main>
+
+  <script src="../../js/main.js"></script>
+</body>
+</html>

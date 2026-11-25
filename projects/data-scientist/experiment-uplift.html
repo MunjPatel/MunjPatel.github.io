@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Experimentation &amp; Uplift Lab | Munj Patel</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../css/style.css">
+</head>
+<body>
+  <nav class="nav">
+    <div class="nav-inner container">
+      <a href="../../index.html" class="logo">Munj Patel</a>
+      <ul class="nav-links">
+        <li><a href="../../index.html#education">Education</a></li>
+        <li><a href="../../index.html#experience">Experience</a></li>
+        <li><a href="../../index.html#research">Research</a></li>
+        <li><a href="../../index.html#skills">Skills</a></li>
+        <li><a href="../../index.html#projects">Projects</a></li>
+        <li><a href="../../index.html#articles">Articles</a></li>
+        <li><a href="../../index.html#contact">Let's Talk</a></li>
+      </ul>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">☰</button>
+    </div>
+  </nav>
+
+  <main class="container">
+    <a href="../../index.html#projects" class="back-link">← Back to Projects</a>
+
+    <header class="project-hero">
+      <h1>Experimentation &amp; Uplift Lab</h1>
+      <div class="project-meta">
+        <span>Data Science · Causal / experimentation · Criteo Uplift</span>
+      </div>
+      <div class="project-hero-image">
+        <img src="../../assets/images/projects/experiment_uplift.png" alt="Experimentation &amp; Uplift Lab">
+      </div>
+    </header>
+
+    <div class="project-body">
+
+      <h2>Product question</h2>
+      <p class="question">
+        Who should we treat to maximize <em>incremental</em> visits — and how do we stop peeking,
+        A/A false positives, and sample-ratio mismatch from lying to us?
+      </p>
+
+      <h2>Overview</h2>
+      <p>
+        Trustworthy A/B diagnostics (A/A sims, peeking under the null, SRM) plus a T-learner uplift model
+        on Criteo Uplift v2.1. Targeting compares uplift scores vs random / propensity-to-convert baselines.
+      </p>
+
+      <h2>Results</h2>
+      <div class="result-callout">
+        Overall ATE ≈ <strong>0.0098</strong> (95% CI [0.0081, 0.0116]).<br>
+        Top <strong>30%</strong> by T-learner uplift ≈ <strong>0.029</strong> incremental rate vs ~0.010 random.<br>
+        A/A false-positive rate in sims ≈ 4% (near 5% target); peeking demo shows how early looks deceive.
+      </div>
+
+      <div class="figure-block">
+        <img src="../../assets/images/projects/experiment_uplift.png" alt="Qini and top-k uplift">
+        <p class="figure-caption">
+          Left: Qini / cumulative incremental vs random. Right: uplift concentrated in the top ranks —
+          treat persuadables, not always-converters.
+        </p>
+      </div>
+
+      <h2>Interpretation</h2>
+      <p>
+        I separate propensity to convert from uplift. Always-converters look strong on response models and waste budget.
+        Experiment hygiene is part of the product for me, not a footnote.
+      </p>
+
+      <div class="project-ctas">
+        <a href="https://ailab.criteo.com/criteo-uplift-prediction-dataset/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Source data →</a>
+        <a href="https://ds-experiment-uplift.streamlit.app/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Live dashboard →</a>
+        <a href="https://github.com/MunjPatel/ds-experiment-uplift" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Source code</a>
+      </div>
+    </div>
+  </main>
+
+  <script src="../../js/main.js"></script>
+</body>
+</html>

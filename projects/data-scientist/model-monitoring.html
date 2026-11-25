@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Model Health Monitor | Munj Patel</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../css/style.css">
+</head>
+<body>
+  <nav class="nav">
+    <div class="nav-inner container">
+      <a href="../../index.html" class="logo">Munj Patel</a>
+      <ul class="nav-links">
+        <li><a href="../../index.html#education">Education</a></li>
+        <li><a href="../../index.html#experience">Experience</a></li>
+        <li><a href="../../index.html#research">Research</a></li>
+        <li><a href="../../index.html#skills">Skills</a></li>
+        <li><a href="../../index.html#projects">Projects</a></li>
+        <li><a href="../../index.html#articles">Articles</a></li>
+        <li><a href="../../index.html#contact">Let's Talk</a></li>
+      </ul>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">☰</button>
+    </div>
+  </nav>
+
+  <main class="container">
+    <a href="../../index.html#projects" class="back-link">← Back to Projects</a>
+
+    <header class="project-hero">
+      <h1>Model Health Monitor</h1>
+      <div class="project-meta">
+        <span>Data Science · MLOps / monitoring · PD model in production loop</span>
+      </div>
+      <div class="project-hero-image">
+        <img src="../../assets/images/projects/model_monitoring.png" alt="Model Health Monitor">
+      </div>
+    </header>
+
+    <div class="project-body">
+
+      <h2>Product question</h2>
+      <p class="question">
+        Once a PD model is live, how do you detect feature/score drift and performance decay early
+        enough to freeze bad auto-approvals — and prove the monitors actually fire?
+      </p>
+
+      <h2>Overview</h2>
+      <p>
+        Michelangelo-style prediction logs joined to outcomes, monthly PSI monitors, performance tracking,
+        and an <em>injected</em> drift incident used to validate alert policy (page owner / freeze approvals).
+      </p>
+
+      <h2>Results</h2>
+      <div class="result-callout">
+        Launch AUC ≈ <strong>0.80</strong>; monitors track PSI with watch (0.10) / alert (0.25) bands.<br>
+        Injected drift on utilization / late-pay features fired alerts and exercised the incident playbook.
+      </div>
+
+      <div class="figure-block">
+        <img src="../../assets/images/projects/model_monitoring.png" alt="PSI and performance monitors">
+        <p class="figure-caption">
+          Left: max feature PSI by serve month with policy thresholds. Right: monthly performance stability.
+        </p>
+      </div>
+
+      <h2>Interpretation</h2>
+      <p>
+        I only trust monitors if I can show an incident path. I injected drift on purpose so I could validate the
+        alert stack end-to-end.
+      </p>
+
+      <div class="project-ctas">
+        <a href="https://www.uber.com/blog/michelangelo-machine-learning-platform/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Source inspiration →</a>
+        <a href="https://ds-model-monitoring.streamlit.app/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Live dashboard →</a>
+        <a href="https://github.com/MunjPatel/ds-model-monitoring" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Source code</a>
+      </div>
+    </div>
+  </main>
+
+  <script src="../../js/main.js"></script>
+</body>
+</html>

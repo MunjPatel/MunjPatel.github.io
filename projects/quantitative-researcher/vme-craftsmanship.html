@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VME Craftsmanship — Mix vs Integrate | Munj Patel</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../css/style.css">
+</head>
+<body>
+  <nav class="nav">
+    <div class="nav-inner container">
+      <a href="../../index.html" class="logo">Munj Patel</a>
+      <ul class="nav-links">
+        <li><a href="../../index.html#education">Education</a></li>
+        <li><a href="../../index.html#experience">Experience</a></li>
+        <li><a href="../../index.html#research">Research</a></li>
+        <li><a href="../../index.html#skills">Skills</a></li>
+        <li><a href="../../index.html#projects">Projects</a></li>
+        <li><a href="../../index.html#articles">Articles</a></li>
+        <li><a href="../../index.html#contact">Let's Talk</a></li>
+      </ul>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">☰</button>
+    </div>
+  </nav>
+
+  <main class="container">
+    <a href="../../index.html#projects" class="back-link">← Back to Projects</a>
+
+    <header class="project-hero">
+      <h1>VME Craftsmanship — Mix vs Integrate</h1>
+      <div class="project-meta">
+        <span>Quantitative Research · Style Premia · Public data (Ken French)</span>
+      </div>
+      <div class="project-hero-image">
+        <img src="../../assets/images/projects/vme_craftsmanship.png" alt="VME Craftsmanship — Mix vs Integrate">
+      </div>
+    </header>
+
+    <div class="project-body">
+
+      <h2>Research question</h2>
+      <p class="question">
+        Given the Asness–Moskowitz–Pedersen value/momentum structure, does AQR-style
+        <em>integrate</em> portfolio construction beat a simple <em>mix</em> of styles after
+        turnover costs — and does any edge clear a Harvey–Liu–Zhu multiple-testing hurdle?
+      </p>
+
+      <h2>Overview</h2>
+      <p>
+        I replicated the negative value–momentum correlation signature on Ken French public portfolios,
+        then ran a walk-forward long/short horse race: value-only, momentum-only, 50/50 mix, and
+        z-score integrate. Weights form at month <em>t</em> and earn <em>t+1</em>, net of one-way
+        turnover costs.
+      </p>
+
+      <h2>Results</h2>
+      <div class="result-callout">
+        Val–mom correlation ≈ <strong>−0.19</strong> (AMP signature).<br>
+        Mix net Sharpe (10 bps) ≈ <strong>0.52</strong> (t≈4.0) · Integrate ≈ <strong>0.42</strong> (t≈3.3).<br>
+        Integrate − Mix Sharpe ≈ <strong>−0.09</strong> — integrate did <em>not</em> win after costs.
+      </div>
+
+      <div class="figure-block">
+        <img src="../../assets/images/projects/vme_craftsmanship.png" alt="Mix vs integrate wealth and cost sensitivity">
+        <p class="figure-caption">
+          Left: cumulative net wealth at 10 bps (paths can cross). Right: net Sharpe across a 0–20 bps cost sweep —
+          mix dominates on risk-adjusted return at every cost point; the integrate “upgrade” does not win after costs.
+        </p>
+      </div>
+
+      <h2>Interpretation</h2>
+      <p>
+        I treat the negative result as the finding: integrate did not beat mix after costs in this public-data setup.
+        Portfolio-level proxies are not stock-level AQR integrate, so I keep the claim scoped to the research process
+        (hypothesis → walk-forward → costs → HLZ).
+      </p>
+
+      <div class="project-ctas">
+        <a href="https://www.aqr.com/Insights/Research/Journal-Article/Value-and-Momentum-Everywhere" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Source paper →</a>
+        <a href="https://qr-vme-craftsmanship.streamlit.app/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Live dashboard →</a>
+        <a href="https://github.com/MunjPatel/qr-vme-craftsmanship" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Source code</a>
+      </div>
+    </div>
+  </main>
+
+  <script src="../../js/main.js"></script>
+</body>
+</html>

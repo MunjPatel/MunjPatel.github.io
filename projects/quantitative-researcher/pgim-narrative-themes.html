@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PGIM Narrative Theme Research Pipeline | Munj Patel</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../css/style.css">
+</head>
+<body>
+  <nav class="nav">
+    <div class="nav-inner container">
+      <a href="../../index.html" class="logo">Munj Patel</a>
+      <ul class="nav-links">
+        <li><a href="../../index.html#education">Education</a></li>
+        <li><a href="../../index.html#experience">Experience</a></li>
+        <li><a href="../../index.html#research">Research</a></li>
+        <li><a href="../../index.html#skills">Skills</a></li>
+        <li><a href="../../index.html#projects">Projects</a></li>
+        <li><a href="../../index.html#articles">Articles</a></li>
+        <li><a href="../../index.html#contact">Let's Talk</a></li>
+      </ul>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">☰</button>
+    </div>
+  </nav>
+
+  <main class="container">
+    <a href="../../index.html#projects" class="back-link">← Back to Projects</a>
+
+    <header class="project-hero">
+      <h1>PGIM Narrative Theme Research Pipeline</h1>
+      <div class="project-meta">
+        <span>Quantitative Equity Research · PGIM · Summer 2026 · Returning Spring 2027</span>
+      </div>
+      <div class="project-hero-image">
+        <img src="../../assets/images/projects/pgim_narrative_themes.png" alt="PGIM Narrative Theme Research Pipeline">
+      </div>
+    </header>
+
+    <div class="project-body">
+
+      <h2>Research question</h2>
+      <p class="question">
+        Can millions of noisy news articles be turned into continuous, PM-usable market themes —
+        with a two-way map between themes and companies / countries / sectors — that risk and
+        quant research can also consume?
+      </p>
+
+      <h2>Overview</h2>
+      <p>
+        As a Quantitative Equity Research Summer Associate at PGIM, I built an end-to-end narrative
+        research pipeline on production-scale Bloomberg news. Portfolio managers needed to see which
+        themes were emerging, fading, recurring, or periodic over any window they chose — and which
+        entities those themes were hitting. Risk wanted themes as narrative inputs into the existing
+        risk stack. Quant research wanted a path to test whether themes lead prices.
+      </p>
+      <p>
+        Summer delivered the PM and risk layers. I return in <strong>Spring 2027 as a Quantitative
+        Research Associate</strong> to study theme-based alpha.
+      </p>
+
+      <h2>What I built</h2>
+      <ul>
+        <li><strong>Phase 1:</strong> MongoDB → filter / normalize / clean with process pools and multi-hundred-thousand-document batches</li>
+        <li><strong>Phase 2:</strong> BERTopic vs graph (FAISS + iGraph) horse race (~95% median max-cluster cosine similarity over 20+ years); production path = BERTopic + VectorDB; monthly centroid lineages with merge/emerge rules; Qwen LLM theme naming</li>
+        <li><strong>Phase 3:</strong> theme ↔ ticker ↔ sector/country concentrations; org-wide Dash dashboards (theme browser + company↔theme explorer)</li>
+      </ul>
+
+      <div class="figure-block">
+        <img src="../../assets/images/projects/pgim_narrative_themes.png" alt="PGIM pipeline schematic">
+        <p class="figure-caption">
+          Non-proprietary schematic of the pipeline. Proprietary dashboard screenshots and internal data are omitted; the live tools were deployed on an org-wide Linux server.
+        </p>
+      </div>
+
+      <h2>Results &amp; interpretation</h2>
+      <div class="result-callout">
+        <strong>Delivered:</strong> production theme lineages + two-way exposure maps for PMs and a theme feed for risk modeling.
+        <br><strong>Method choice:</strong> graph approach matched BERTopic quality (~95% similarity) but BERTopic shipped as the industry-standard internal path.
+        <br><strong>Next:</strong> Spring 2027 alpha tests — do emerging/fading/recurring themes appear before they are fully priced?
+      </div>
+
+      <h2>Why this matters for QR roles</h2>
+      <p>
+        This is the day-to-day of modern equity research tooling: scale on alt/text data, compare methods
+        with quantitative diagnostics, turn clusters into continuous research objects, and hand usable
+        outputs to PMs and risk — then ask the alpha question carefully.
+      </p>
+
+      <div class="project-ctas">
+        <a href="../../index.html#experience" class="btn btn-primary">Experience bullets →</a>
+        <a href="https://www.linkedin.com/in/munj-patel" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">LinkedIn</a>
+      </div>
+    </div>
+  </main>
+
+  <script src="../../js/main.js"></script>
+</body>
+</html>

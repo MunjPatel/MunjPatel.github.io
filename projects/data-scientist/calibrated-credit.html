@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calibrated Credit Decisioning | Munj Patel</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../css/style.css">
+</head>
+<body>
+  <nav class="nav">
+    <div class="nav-inner container">
+      <a href="../../index.html" class="logo">Munj Patel</a>
+      <ul class="nav-links">
+        <li><a href="../../index.html#education">Education</a></li>
+        <li><a href="../../index.html#experience">Experience</a></li>
+        <li><a href="../../index.html#research">Research</a></li>
+        <li><a href="../../index.html#skills">Skills</a></li>
+        <li><a href="../../index.html#projects">Projects</a></li>
+        <li><a href="../../index.html#articles">Articles</a></li>
+        <li><a href="../../index.html#contact">Let's Talk</a></li>
+      </ul>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">☰</button>
+    </div>
+  </nav>
+
+  <main class="container">
+    <a href="../../index.html#projects" class="back-link">← Back to Projects</a>
+
+    <header class="project-hero">
+      <h1>Calibrated Credit Decisioning</h1>
+      <div class="project-meta">
+        <span>Data Science · Credit ML · UCI public revolving credit</span>
+      </div>
+      <div class="project-hero-image">
+        <img src="../../assets/images/projects/calibrated_credit.png" alt="Calibrated Credit Decisioning">
+      </div>
+    </header>
+
+    <div class="project-body">
+
+      <h2>Product question</h2>
+      <p class="question">
+        How should a revolving-credit default model be calibrated and thresholded so approval
+        decisions optimize expected loss / profit — not AUC alone?
+      </p>
+
+      <h2>Overview</h2>
+      <p>
+        LightGBM PD model on UCI credit-card default data, with Platt and isotonic calibration,
+        reliability diagnostics, and an expected-loss threshold sweep for approval policy.
+        Leakage controls and walk-forward evaluation are part of the packet.
+      </p>
+
+      <h2>Results</h2>
+      <div class="result-callout">
+        Isotonic LightGBM: AUC ≈ <strong>0.79</strong>, ECE ≈ <strong>0.011</strong> (vs raw ECE ≈ 0.22).<br>
+        Threshold sweep shows profit/loss tradeoffs as approval PD cutoff changes — policy is economic, not ROC-max.
+      </div>
+
+      <div class="figure-block">
+        <img src="../../assets/images/projects/calibrated_credit.png" alt="Reliability and threshold sweep">
+        <p class="figure-caption">
+          Left: reliability curves — calibration pulls predicted PD toward observed default rates.
+          Right: realized profit vs approval threshold.
+        </p>
+      </div>
+
+      <h2>Interpretation</h2>
+      <p>
+        I treat rank-order skill (AUC) as insufficient for credit decisioning. Calibration and dollar thresholds
+        are what turn the classifier into a decision system I can defend.
+      </p>
+
+      <div class="project-ctas">
+        <a href="https://archive.ics.uci.edu/dataset/350/default+of+credit+card+clients" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Source data →</a>
+        <a href="https://ds-calibrated-credit.streamlit.app/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Live dashboard →</a>
+        <a href="https://github.com/MunjPatel/ds-calibrated-credit" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Source code</a>
+      </div>
+    </div>
+  </main>
+
+  <script src="../../js/main.js"></script>
+</body>
+</html>

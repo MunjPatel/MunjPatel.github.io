@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PIT Weather × Equity Features | Munj Patel</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../css/style.css">
+</head>
+<body>
+  <nav class="nav">
+    <div class="nav-inner container">
+      <a href="../../index.html" class="logo">Munj Patel</a>
+      <ul class="nav-links">
+        <li><a href="../../index.html#education">Education</a></li>
+        <li><a href="../../index.html#experience">Experience</a></li>
+        <li><a href="../../index.html#research">Research</a></li>
+        <li><a href="../../index.html#skills">Skills</a></li>
+        <li><a href="../../index.html#projects">Projects</a></li>
+        <li><a href="../../index.html#articles">Articles</a></li>
+        <li><a href="../../index.html#contact">Let's Talk</a></li>
+      </ul>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">☰</button>
+    </div>
+  </nav>
+
+  <main class="container">
+    <a href="../../index.html#projects" class="back-link">← Back to Projects</a>
+
+    <header class="project-hero">
+      <h1>PIT Weather × Equity Features</h1>
+      <div class="project-meta">
+        <span>Quantitative Research · Alt-data / Point-in-time · NOAA + SPX</span>
+      </div>
+      <div class="project-hero-image">
+        <img src="../../assets/images/projects/weather_features.png" alt="PIT Weather × Equity Features">
+      </div>
+    </header>
+
+    <div class="project-body">
+
+      <h2>Research question</h2>
+      <p class="question">
+        After seasonal residualization and a strong autoregressive baseline, do point-in-time
+        NYC temperature anomalies add out-of-sample predictive content for next-day SPX returns
+        (Cao–Wei temperature hypothesis)?
+      </p>
+
+      <h2>Overview</h2>
+      <p>
+        Alt-data QR work is mostly alignment + incremental lift + knowing when to kill an idea.
+        I joined NOAA GHCNd weather to SPX under a strict PIT rule (weather on day <em>t</em> predicts
+        close-to-close return <em>t→t+1</em>), residualized temperature vs expanding day-of-year norms,
+        and compared walk-forward IC / OOS R² vs a lag-return + realized-vol baseline.
+      </p>
+
+      <h2>Results</h2>
+      <div class="result-callout">
+        Full-sample temp-anomaly correlation ≈ <strong>−0.008</strong> (t≈−0.75, n.s.).<br>
+        OOS R² baseline ≈ <strong>−0.0018</strong> · with weather ≈ <strong>−0.0021</strong> (Δ≈−0.0004).<br>
+        Mean walk-forward IC: baseline <strong>0.111</strong> vs weather <strong>0.104</strong>.
+      </div>
+
+      <div class="figure-block">
+        <img src="../../assets/images/projects/weather_features.png" alt="Weather IC and regime decay">
+        <p class="figure-caption">
+          Left: smoothed walk-forward IC — weather does not dominate the baseline. Right: regime correlations
+          remain weak. Verdict: no reliable OOS lift after controls.
+        </p>
+      </div>
+
+      <h2>Interpretation</h2>
+      <p>
+        I report the null/fragile OOS result as the outcome. The value for me is the PIT discipline and documenting
+        when a feature fails — not forcing a weather-alpha claim.
+      </p>
+
+      <div class="project-ctas">
+        <a href="https://doi.org/10.1016/j.jbankfin.2004.06.028" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Source paper →</a>
+        <a href="https://qr-weather-features.streamlit.app/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Live dashboard →</a>
+        <a href="https://github.com/MunjPatel/qr-weather-features" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Source code</a>
+      </div>
+    </div>
+  </main>
+
+  <script src="../../js/main.js"></script>
+</body>
+</html>
