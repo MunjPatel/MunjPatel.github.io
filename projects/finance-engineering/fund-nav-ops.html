@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fund NAV & Performance Operations | Munj Patel</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../css/style.css">
+</head>
+<body>
+  <nav class="nav">
+    <div class="nav-inner container">
+      <a href="../../index.html" class="logo">Munj Patel</a>
+      <ul class="nav-links">
+        <li><a href="../../index.html#education">Education</a></li>
+        <li><a href="../../index.html#experience">Experience</a></li>
+        <li><a href="../../index.html#research">Research</a></li>
+        <li><a href="../../index.html#skills">Skills</a></li>
+        <li><a href="../../index.html#projects">Projects</a></li>
+        <li><a href="../../index.html#articles">Articles</a></li>
+        <li><a href="../../index.html#contact">Let's Talk</a></li>
+      </ul>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">☰</button>
+    </div>
+  </nav>
+
+  <main class="container">
+    <a href="../../index.html#projects" class="back-link">← Back to Projects</a>
+
+    <header class="project-hero">
+      <h1>Fund NAV & Performance Operations</h1>
+      <div class="project-meta">
+        <span>Fund Operations · Reconciliation · NAV verification · Performance</span>
+      </div>
+      <div class="project-hero-image">
+        <img src="../../assets/images/projects/fund_nav_ops.png" alt="Fund NAV & Performance Operations">
+      </div>
+    </header>
+
+    <div class="project-body">
+      <h2>Question</h2>
+      <p class="question">Can an ops analyst catch every trade, cash, and NAV break against the prime broker and administrator, and explain daily/MTD/YTD performance net of fees?</p>
+
+      <h2>Overview</h2>
+      <p>A daily engine for a $50M three-sleeve fund (momentum, mean reversion, stat-arb) runs over two years of trades, dividends, subscriptions and redemptions, management and performance fees (20% over a high-water mark), and expense accruals. Prime-broker and administrator records are built with planted breaks: missing, duplicate, wrong-quantity and wrong-price trades; commission mismatches; stale prices; wrong fee rates; missed accruals; unbooked dividends. The pipeline reconciles trades, positions, and cash, rebuilds the administrator's NAV component by component, and produces gross/net TWR, money-weighted return, monthly tables, and sleeve attribution, with an Excel pack whose checks are live formulas.</p>
+
+      <h2>Results</h2>
+      <div class='result-callout'>Trade recon: <strong>30/30 breaks caught at 100% precision</strong> across 1,240 trades; all 24 cash events traced to a cause. NAV checks: a tolerance-only check catches 77.8% of admin errors; the component rebuild catches <strong>100%</strong> and names the right root cause every time. Net TWR 2.8% vs 7.0% gross after $2.08M of fees.</div>
+
+      <div class="figure-block">
+        <img src="../../assets/images/projects/fund_nav_ops.png" alt="Fund NAV & Performance Operations">
+      </div>
+
+      <div class="project-ctas">
+        <a href="https://github.com/MunjPatel/fund-nav-ops" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Source code</a>
+      </div>
+    </div>
+  </main>
+
+  <script src="../../js/main.js"></script>
+</body>
+</html>

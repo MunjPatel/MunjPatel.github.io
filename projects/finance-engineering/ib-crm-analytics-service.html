@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IB CRM Analytics Service (Java / Spring Boot) | Munj Patel</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../css/style.css">
+</head>
+<body>
+  <nav class="nav">
+    <div class="nav-inner container">
+      <a href="../../index.html" class="logo">Munj Patel</a>
+      <ul class="nav-links">
+        <li><a href="../../index.html#education">Education</a></li>
+        <li><a href="../../index.html#experience">Experience</a></li>
+        <li><a href="../../index.html#research">Research</a></li>
+        <li><a href="../../index.html#skills">Skills</a></li>
+        <li><a href="../../index.html#projects">Projects</a></li>
+        <li><a href="../../index.html#articles">Articles</a></li>
+        <li><a href="../../index.html#contact">Let's Talk</a></li>
+      </ul>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">☰</button>
+    </div>
+  </nav>
+
+  <main class="container">
+    <a href="../../index.html#projects" class="back-link">← Back to Projects</a>
+
+    <header class="project-hero">
+      <h1>IB CRM Analytics Service (Java / Spring Boot)</h1>
+      <div class="project-meta">
+        <span>Software Engineering · Java 17 · Spring Boot · REST + GraphQL · Kafka</span>
+      </div>
+      <div class="project-hero-image">
+        <img src="../../assets/images/projects/ib_crm_analytics_service.png" alt="IB CRM Analytics Service (Java / Spring Boot)">
+      </div>
+    </header>
+
+    <div class="project-body">
+      <h2>Question</h2>
+      <p class="question">Which priority clients is the bank under-covering, how healthy is each relationship, and what is the stage-weighted fee pipeline, while upstream meeting and email events stream in without double-counting?</p>
+
+      <h2>Overview</h2>
+      <p>A Spring Boot 3 service with a JPA data model of clients, bankers, interactions, and deals (PostgreSQL in Docker, H2 locally). REST, a GraphQL mutation, and a Kafka consumer all share one validated write path that de-duplicates on the source event id. Analytics include JPQL coverage-gap queries, a 0–100 relationship health score (recency, frequency, banker breadth, deal momentum), stage-probability-weighted pipeline by sector, and a banker leaderboard. The stack ships with docker-compose (Postgres + Kafka KRaft) and 17 JUnit / MockMvc / GraphQL tests.</p>
+
+      <h2>Results</h2>
+      <div class='result-callout'>On a seeded 150-client book: <strong>10 coverage gaps</strong>, including all 6 deliberately neglected tier-A accounts; <strong>13 at-risk</strong> relationships; $677M of stage-weighted pipeline. The Kafka listener ingests an event once, de-duplicates the replay, and rejects malformed, unknown-client, and future-dated messages. <strong>17/17 tests pass.</strong></div>
+
+      <div class="figure-block">
+        <img src="../../assets/images/projects/ib_crm_analytics_service.png" alt="IB CRM Analytics Service (Java / Spring Boot)">
+      </div>
+
+      <div class="project-ctas">
+        <a href="https://github.com/MunjPatel/ib-crm-analytics-service" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Source code</a>
+      </div>
+    </div>
+  </main>
+
+  <script src="../../js/main.js"></script>
+</body>
+</html>

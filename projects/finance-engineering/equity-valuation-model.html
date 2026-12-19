@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EDGAR-Driven Valuation & M&A Model (PAYC) | Munj Patel</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../css/style.css">
+</head>
+<body>
+  <nav class="nav">
+    <div class="nav-inner container">
+      <a href="../../index.html" class="logo">Munj Patel</a>
+      <ul class="nav-links">
+        <li><a href="../../index.html#education">Education</a></li>
+        <li><a href="../../index.html#experience">Experience</a></li>
+        <li><a href="../../index.html#research">Research</a></li>
+        <li><a href="../../index.html#skills">Skills</a></li>
+        <li><a href="../../index.html#projects">Projects</a></li>
+        <li><a href="../../index.html#articles">Articles</a></li>
+        <li><a href="../../index.html#contact">Let's Talk</a></li>
+      </ul>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">☰</button>
+    </div>
+  </nav>
+
+  <main class="container">
+    <a href="../../index.html#projects" class="back-link">← Back to Projects</a>
+
+    <header class="project-hero">
+      <h1>EDGAR-Driven Valuation & M&A Model (PAYC)</h1>
+      <div class="project-meta">
+        <span>Equity Research / IB · DCF · Trading comps · Accretion/dilution</span>
+      </div>
+      <div class="project-hero-image">
+        <img src="../../assets/images/projects/equity_valuation_model.png" alt="EDGAR-Driven Valuation & M&A Model (PAYC)">
+      </div>
+    </header>
+
+    <div class="project-body">
+      <h2>Question</h2>
+      <p class="question">What is Paycom worth on fundamentals versus HCM peers, and would an ADP acquisition at a 30% premium add to or dilute EPS?</p>
+
+      <h2>Overview</h2>
+      <p>Ten-K financials for PAYC and peers (PCTY, ADP, PAYX, WDAY) come from the SEC companyfacts API, with tag fallbacks for missing XBRL items. The model computes WACC from a Blume-adjusted beta and runs a five-year DCF with both Gordon-growth and exit-multiple terminal values, plus sensitivity grids. It builds a trading-comps table with peer medians and a 50/50 cash-and-stock merger model with synergy break-even. Everything is exported to an Excel workbook whose valuation sheets are live formulas, independently recalculated and checked.</p>
+
+      <h2>Results</h2>
+      <div class='result-callout'>WACC <strong>9.2%</strong>. Gordon DCF <strong>$180/share</strong> (terminal value 76% of EV) vs exit-multiple DCF $338 vs a $243 market price. PAYC trades at 14.2x EV/EBITDA vs an 18.1x peer median. The ADP deal is <strong>−4.0% dilutive</strong>; it would need about $603M of synergies to break even.</div>
+
+      <div class="figure-block">
+        <img src="../../assets/images/projects/equity_valuation_model.png" alt="EDGAR-Driven Valuation & M&A Model (PAYC)">
+      </div>
+
+      <div class="project-ctas">
+        <a href="https://github.com/MunjPatel/equity-valuation-model" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Source code</a>
+      </div>
+    </div>
+  </main>
+
+  <script src="../../js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FP&A Driver Planning & Verified AI Commentary | Munj Patel</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../css/style.css">
+</head>
+<body>
+  <nav class="nav">
+    <div class="nav-inner container">
+      <a href="../../index.html" class="logo">Munj Patel</a>
+      <ul class="nav-links">
+        <li><a href="../../index.html#education">Education</a></li>
+        <li><a href="../../index.html#experience">Experience</a></li>
+        <li><a href="../../index.html#research">Research</a></li>
+        <li><a href="../../index.html#skills">Skills</a></li>
+        <li><a href="../../index.html#projects">Projects</a></li>
+        <li><a href="../../index.html#articles">Articles</a></li>
+        <li><a href="../../index.html#contact">Let's Talk</a></li>
+      </ul>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">☰</button>
+    </div>
+  </nav>
+
+  <main class="container">
+    <a href="../../index.html#projects" class="back-link">← Back to Projects</a>
+
+    <header class="project-hero">
+      <h1>FP&A Driver Planning & Verified AI Commentary</h1>
+      <div class="project-meta">
+        <span>Business Analysis / FP&A · Driver-based planning · AI guardrails</span>
+      </div>
+      <div class="project-hero-image">
+        <img src="../../assets/images/projects/fpa_driver_planning.png" alt="FP&A Driver Planning & Verified AI Commentary">
+      </div>
+    </header>
+
+    <div class="project-body">
+      <h2>Question</h2>
+      <p class="question">Can a driver-based plan explain budget-vs-actual variance exactly, and can AI-drafted management commentary be verified mechanically before release?</p>
+
+      <h2>Overview</h2>
+      <p>Revenue is driven by units × price × discount across 3 regions × 3 products; opex by department headcount × loaded cost plus programs. The model produces Base, Upside, and Downside budgets, simulated actuals for months 1–9, and a run-rate reforecast. Variance tools split revenue into volume, mix, and price effects that reconcile exactly, and split people cost into headcount and cost-per-head effects. An AI drafter (template, or an LLM when a key is set) writes commentary, and a verifier extracts every $, %, and headcount figure and matches it, including sign, to the approved numbers.</p>
+
+      <h2>Results</h2>
+      <div class='result-callout'>YTD revenue <strong>+$2.2M (+2.6%)</strong> vs budget, bridged as volume −$1.3M, mix +$3.1M, price +$0.4M (residual &lt; $1e-8). FY forecast $119.0M revenue at an 18.8% EBITDA margin. Guardrail: the clean draft passes <strong>20/20</strong>; a draft with typical LLM slips is blocked (<strong>3/3</strong> slips caught).</div>
+
+      <div class="figure-block">
+        <img src="../../assets/images/projects/fpa_driver_planning.png" alt="FP&A Driver Planning & Verified AI Commentary">
+      </div>
+
+      <div class="project-ctas">
+        <a href="https://github.com/MunjPatel/fpa-driver-planning" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Source code</a>
+      </div>
+    </div>
+  </main>
+
+  <script src="../../js/main.js"></script>
+</body>
+</html>
