@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alt-Data Revenue Nowcast (Wikipedia × EDGAR) | Munj Patel</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../css/style.css">
+</head>
+<body>
+  <nav class="nav">
+    <div class="nav-inner container">
+      <a href="../../index.html" class="logo">Munj Patel</a>
+      <ul class="nav-links">
+        <li><a href="../../index.html#education">Education</a></li>
+        <li><a href="../../index.html#experience">Experience</a></li>
+        <li><a href="../../index.html#research">Research</a></li>
+        <li><a href="../../index.html#skills">Skills</a></li>
+        <li><a href="../../index.html#projects">Projects</a></li>
+        <li><a href="../../index.html#articles">Articles</a></li>
+        <li><a href="../../index.html#contact">Let's Talk</a></li>
+      </ul>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">☰</button>
+    </div>
+  </nav>
+
+  <main class="container">
+    <a href="../../index.html#projects" class="back-link">← Back to Projects</a>
+
+    <header class="project-hero">
+      <h1>Alt-Data Revenue Nowcast (Wikipedia × EDGAR)</h1>
+      <div class="project-meta">
+        <span>Investment Data Analysis · Alternative data · Validation · Walk-forward</span>
+      </div>
+      <div class="project-hero-image">
+        <img src="../../assets/images/projects/alt_data_nowcast.png" alt="Alt-Data Revenue Nowcast (Wikipedia × EDGAR)">
+      </div>
+    </header>
+
+    <div class="project-body">
+      <h2>Question</h2>
+      <p class="question">Does daily public attention to a consumer brand, known at quarter end, improve a revenue nowcast or rank revenue surprises before earnings?</p>
+
+      <h2>Overview</h2>
+      <p>Daily Wikimedia pageviews for 33 brand articles across 28 consumer tickers (2016–2026) are validated: redirect stubs excluded, title renames stitched, orphan breaks truncated, bot spikes removed with a point-in-time filter. The cleaned data is aligned to each company's own fiscal quarter and paired with point-in-time SEC EDGAR revenue (derived Q4). A walk-forward ridge nowcast is tested against a growth-persistence baseline, alongside a market-adjusted tercile long/short around the print.</p>
+
+      <h2>Results</h2>
+      <div class='result-callout'>23/28 tickers usable, with every exclusion explained; spike filter recovers <strong>25/25</strong> planted bursts. Attention does not lower nowcast error, but ranks revenue surprises with <strong>IC 0.12 (t = 2.0)</strong>, falling to 0.03 outside 2020–21. The trade is +2.3%/quarter at t = 1.24, so <strong>regime-dependent, not a standalone signal</strong>.</div>
+
+      <div class="figure-block">
+        <img src="../../assets/images/projects/alt_data_nowcast.png" alt="Alt-Data Revenue Nowcast (Wikipedia × EDGAR)">
+      </div>
+
+      <div class="project-ctas">
+        <a href="https://github.com/MunjPatel/alt-data-nowcast" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Source code</a>
+      </div>
+    </div>
+  </main>
+
+  <script src="../../js/main.js"></script>
+</body>
+</html>
